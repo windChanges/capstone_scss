@@ -1,0 +1,274 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background-color: #f2f4f7;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  overflow: auto;
+}
+
+.modal.show {
+  display: block;
+}
+
+.modal__content {
+  background-color: #fff;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.modal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.modal__header h3 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.close__modal {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #999;
+  transition: color 0.3s;
+}
+
+.close__modal:hover {
+  color: #333;
+}
+
+.form__group {
+  margin-bottom: 20px;
+}
+
+.form__group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.form__group input,
+.form__group select,
+.form__group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+  box-sizing: border-box;
+}
+
+.form__group input:focus,
+.form__group select:focus,
+.form__group textarea:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.form__group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.form__actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.form__actions button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn__submit {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.btn__submit:hover {
+  background-color: #45a049;
+}
+
+.btn__cancel {
+  background-color: #f44336;
+  color: white;
+}
+
+.btn__cancel:hover {
+  background-color: #da190b;
+}
+
+.hidden {
+  display: none;
+}
+
+header {
+  height: 100px;
+  background-color: aqua;
+}
+header .container .header__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .container .header__content img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+header .container .header__content .search__header {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 0 20px;
+  width: 350px;
+  justify-content: space-between;
+  border-radius: 20px;
+  height: 40px;
+  color: #333;
+}
+header .container .header__content .search__header input {
+  border: none;
+  outline: none;
+  width: 80%;
+}
+header .container .header__content .user__header button {
+  background: rgb(0, 254, 0);
+  width: 110px;
+  height: 42px;
+  line-height: 42px;
+  border-radius: 32px;
+  color: #44402f;
+  cursor: pointer;
+}
+header .container .header__content .user__header button:hover {
+  background-color: rgba(0, 254, 0, 0.5);
+}
+header .container .header__content .user__header i {
+  font-size: 16px;
+  margin-right: 3px;
+}
+
+.content__table {
+  padding: 30px 0px;
+}
+.content__table .container h2 {
+  font-size: 40px;
+  text-align: center;
+}
+.content__table .container .top__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.content__table .container .top__content .filter {
+  display: flex;
+  align-items: center;
+}
+.content__table .container .top__content .filter label {
+  font-size: 1rem;
+  margin-right: 5px;
+}
+.content__table .container .top__content .filter select {
+  border: 2px solid #ccc;
+  padding: 5px 10px;
+}
+.content__table .container .top__content .add__Product button {
+  padding: 10px 20px;
+  border: 1px solid #4CAF50;
+  border-radius: 15px;
+  background-color: #4CAF50;
+  cursor: pointer;
+  color: white;
+}
+.content__table .container .top__content .add__Product button:hover {
+  background-color: #45a049;
+}
+.content__table .container .table__content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border: 1px solid #ddd;
+}
+.content__table .container .table__content table thead {
+  background-color: #2196F3;
+  color: white;
+}
+.content__table .container .table__content table thead th {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+.content__table .container .table__content table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+.content__table .container .table__content table tbody tr td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+.content__table .container .table__content table tbody tr .edit__btn {
+  padding: 5px 10px;
+  margin-right: 5px;
+  border: 1px solid #FFC107;
+  border-radius: 15px;
+  background-color: #FFC107;
+  color: white;
+  cursor: pointer;
+}
+.content__table .container .table__content table tbody tr .edit__btn:hover {
+  background-color: #e0a800;
+}
+.content__table .container .table__content table tbody tr .delete__btn {
+  padding: 5px 10px;
+  border: 1px solid #F44336;
+  border-radius: 15px;
+  background-color: #F44336;
+  color: white;
+  cursor: pointer;
+}
+.content__table .container .table__content table tbody tr .delete__btn:hover {
+  background-color: #d32f2f;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}/*# sourceMappingURL=index.css.map */

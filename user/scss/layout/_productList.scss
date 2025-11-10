@@ -1,0 +1,73 @@
+.bottom__Product {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    .product__item {
+        width: 100%;
+        background-color: white;
+        text-align: center;
+
+        img {
+            width: 80%;
+            margin-top: 5px;
+        }
+
+        .name__product {
+            font-size: 18px;
+            margin: 10px 0 5px 5px;
+            text-align: left;
+        }
+
+        .price__product {
+            font-size: 20px;
+            margin: 5px 0 5px 5px;
+            text-align: left;
+            color: red;
+            font-weight: bold;
+            position: relative;
+
+            ::after {
+                content: "₫";
+                font-weight: bold;
+                margin-left: 1px;
+                top:-3px;
+                font-size: 0.8rem;
+            }
+        }
+        .desc__product {
+            font-size: 14px;
+            margin: 5px 0 5px 5px;
+            text-align: left;
+            color: gray;
+        }
+        .cart__product{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 5px 5px 10px 5px;
+
+            .type__product {
+                font-size: 14px;
+                text-align: left;
+                color: gray;
+            }
+
+            i{
+                font-size: 20px;
+                color: black;
+                cursor: pointer;
+                
+                &:hover{
+                    color: red;
+                }
+            }
+
+        }
+    }
+}

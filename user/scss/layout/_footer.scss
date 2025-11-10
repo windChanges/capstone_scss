@@ -1,0 +1,14 @@
+.footer{
+    background-color: #ffd500;
+    margin-top: 20px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .content__footer{
+        text-align: center;
+        font-size: 40px;
+        color: black;
+        padding: 20px 0;
+    }
+}

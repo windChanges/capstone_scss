@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>admin</title>
+    <!-- font awesome -->
+    <!-- font awesome  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- main css -->
+    <link rel="stylesheet" href="./css/index.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header__content">
+          <img src="./img/logo_admin.jpg" alt="logo admin" />
+          <div class="search__header">
+            <input type="text" placeholder="Nhập tên sản phẩm ..." />
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+          <div class="user__header">
+            <button><i class="fa-solid fa-user"></i>Hello, Admin</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <section class="content__table">
+      <div class="container">
+        <h2>Quản lý sản phẩm</h2>
+        <div class="top__content">
+          <div class="filter">
+            <label for="filter__price">Giá</label>
+            <select name="filter__price" id="filter__price">
+              <option value="all">Mặc định  </option>
+              <option value="low-to-high">Giá thấp đến cao</option>
+              <option value="high-to-low">Giá cao đến thấp</option>
+            </select>
+          </div>
+          <div class="add__Product">
+            <button id="add__productBtn">Thêm sản phẩm</button>
+          </div>
+        </div>
+        <div class="table__content">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Tên sản phẩm</th>
+                <th>Hình ảnh</th>
+                <th>Giá</th>
+                <th>Danh mục</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody id="product__tableBody">
+              <!-- Product rows will be dynamically inserted here -->
+            </tbody>
+          </table>
+      </div>
+    </section>
+    
+    <!-- Modal Thêm Sản Phẩm -->
+    <div id="productModal" class="modal">
+      <div class="modal__content">
+        <div class="modal__header">
+          <h3 id="title_form">Thêm sản phẩm mới</h3>
+          <button class="close__modal">&times;</button>
+        </div>
+        <form id="productForm">
+          <div class="form__group">
+            <label for="productName">Tên sản phẩm <span style="color: red;">*</span></label>
+            <input type="text" id="productName" name="name" required />
+          </div>
+          <div class="form__group">
+            <label for="productPrice">Giá <span style="color: red;">*</span></label>
+            <input type="number" id="productPrice" name="price" required />
+          </div>
+          <div class="form__group">
+            <label for="productScreen">Màn hình</label>
+            <input type="text" id="productScreen" name="screen" placeholder="Ví dụ: screen 68" />
+          </div>
+          <div class="form__group">
+            <label for="productBackCamera">Camera sau</label>
+            <input type="text" id="productBackCamera" name="backCamera" placeholder="Ví dụ: 2 camera 12 MP" />
+          </div>
+          <div class="form__group">
+            <label for="productFrontCamera">Camera trước</label>
+            <input type="text" id="productFrontCamera" name="frontCamera" placeholder="Ví dụ: 7 MP" />
+          </div>
+          <div class="form__group">
+            <label for="productImg">Link hình ảnh <span style="color: red;">*</span></label>
+            <input type="url" id="productImg" name="img" required placeholder="https://example.com/image.jpg" />
+          </div>
+          <div class="form__group">
+            <label for="productType">Loại sản phẩm <span style="color: red;">*</span></label>
+            <select id="productType" name="type" required>
+              <option value="">-- Chọn loại --</option>
+              <option value="iphone">iPhone</option>
+              <option value="Samsung">Samsung</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="productDesc">Mô tả</label>
+            <textarea id="productDesc" name="desc" placeholder="Nhập mô tả sản phẩm..."></textarea>
+          </div>
+          <div class="form__actions">
+            <button type="button" class="btn__cancel">Hủy</button>
+            <button type="submit" id="btnAdd" class="btn__submit" onclick="handleAddProduct(event)">Thêm sản phẩm</button>
+             <!-- Nút cập nhật sản phẩm -->
+            <button type="button" id="btnUpdate" class="btn__submit hidden">Cập nhật sản phẩm</button>
+          </div>
+        </form>
+      </div>
+    </div>
+   
+    <!-- CDN axios -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.11.0/axios.min.js"
+      integrity="sha512-h9644v03pHqrIHThkvXhB2PJ8zf5E9IyVnrSfZg8Yj8k4RsO4zldcQc4Bi9iVLUCCsqNY0b4WXVV4UB+wbWENA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <!-- main js -->
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
